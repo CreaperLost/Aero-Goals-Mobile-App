@@ -1,0 +1,6 @@
+{
+  "name": "Daily Goals",
+  "description": "A beautiful visual daily goals and habit tracker that records historical streaks, completion stats, and sends daily motivational reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
